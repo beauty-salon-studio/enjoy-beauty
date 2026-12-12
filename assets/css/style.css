@@ -1175,10 +1175,13 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding: 0;
   border: 0;
   background: var(--bg-soft);
+  color: inherit;
   overflow: hidden;
   text-align: left;
+  text-decoration: none;
   break-inside: avoid;
   cursor: zoom-in;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .gallery__item img {

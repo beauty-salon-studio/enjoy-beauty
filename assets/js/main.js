@@ -253,12 +253,13 @@
   }
 
   function openLightbox(index, trigger) {
-    if (!lightbox || !lightboxImg) return;
+    if (!lightbox || !lightboxImg || typeof lightbox.showModal !== "function") return false;
     currentPhoto = index;
     lightboxTrigger = trigger;
     renderPhoto();
     document.body.classList.add("lightbox-open");
     lightbox.showModal();
+    return true;
   }
 
   function stepPhoto(direction) {
@@ -267,8 +268,9 @@
   }
 
   items.forEach(function (item, index) {
-    item.addEventListener("click", function () {
-      openLightbox(index, item);
+    item.addEventListener("click", function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (openLightbox(index, item)) event.preventDefault();
     });
   });
 
