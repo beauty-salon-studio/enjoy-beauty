@@ -2,7 +2,7 @@
 
 Сайт салона красоты **Enjoy beauty studio** — Москва, Вишнёвая улица, 9, корп. 1 (м. Тушинская).
 
-**Живой сайт:** https://svezhiy-razum.github.io/enjoy-beauty/
+**Живой сайт:** https://beauty-salon-studio.github.io/enjoy-beauty/
 
 ## О проекте
 
